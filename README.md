@@ -44,7 +44,7 @@ const ali = {
 | Project | What it is | Try it |
 |---|---|---|
 | **Discord Data Viewer** | Privacy-first dashboard for your Discord data export, 100% in the browser | [Open ↗](https://alicodezx.github.io/Discord-Data-Package-Viewer/) |
-| **duologue** | Private, in-browser WhatsApp chat analytics for two people | [Open ↗](https://duologue-gilt.vercel.app) |
+| **duologue** | Private, in-browser WhatsApp chat analytics for two people | [Open ↗](https://duologue-app.vercel.app) |
 | **Spotify Stats** | Local-first archive of your Spotify listening history and library | [Open ↗](https://spotify-stats-tracker.vercel.app) |
 | **Rozgar Portal** | Fleet and finance dashboard for a rickshaw livelihood program (CFWO) | [Open ↗](https://rozgar-portal.vercel.app) |
 | **ExpenseMate** | Offline-ready expense tracker PWA with budgets, goals and charts | [Open ↗](https://expense-mate-six.vercel.app) |
