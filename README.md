@@ -32,8 +32,11 @@ const ali = {
 
 <p align="center">
   <a href="https://github.com/alicodezx/Discord-Data-Package-Viewer"><img src="https://github-readme-stats.shion.dev/api/pin/?username=alicodezx&repo=Discord-Data-Package-Viewer&theme=tokyonight&hide_border=true" alt="Discord Data Package Viewer" /></a>
+  <a href="https://github.com/alicodezx/duologue"><img src="https://github-readme-stats.shion.dev/api/pin/?username=alicodezx&repo=duologue&theme=tokyonight&hide_border=true" alt="duologue" /></a>
+  <a href="https://github.com/alicodezx/Spotify-Stats-Tracker"><img src="https://github-readme-stats.shion.dev/api/pin/?username=alicodezx&repo=Spotify-Stats-Tracker&theme=tokyonight&hide_border=true" alt="Spotify Stats Tracker" /></a>
   <a href="https://github.com/alicodezx/rabbit-hole"><img src="https://github-readme-stats.shion.dev/api/pin/?username=alicodezx&repo=rabbit-hole&theme=tokyonight&hide_border=true" alt="rabbit-hole" /></a>
   <a href="https://github.com/alicodezx/ctrlaltwin-mech-royale"><img src="https://github-readme-stats.shion.dev/api/pin/?username=alicodezx&repo=ctrlaltwin-mech-royale&theme=tokyonight&hide_border=true" alt="CtrlAltWin Mech Royale bot" /></a>
+  <a href="https://github.com/alicodezx/TicTacToe"><img src="https://github-readme-stats.shion.dev/api/pin/?username=alicodezx&repo=TicTacToe&theme=tokyonight&hide_border=true" alt="Multiplayer Tic Tac Toe" /></a>
 </p>
 
 #### 🌐 Live apps
